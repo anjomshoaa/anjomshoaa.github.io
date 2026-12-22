@@ -49,7 +49,7 @@ const paper = defineCollection({
 
 
 const project = defineCollection({
-    loader: glob({ base: './src/content/projects', pattern: '**/*.md' }),
+    loader: glob({ base: './src/content/Projects', pattern: '**/*.md' }),
     schema: ({ image }) =>
         z.object({
             name: z.string(),
