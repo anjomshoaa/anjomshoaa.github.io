@@ -13,6 +13,8 @@ const projects = (await getCollection('project'))
   .filter((project) => project.data.published === true && project.data.type === 'featured')
 	.sort((a, b) => a.data.years.localeCompare(b.data.years))
 
+  console.log(projects)
+
 ---
 
 <Layout title="Projects">
